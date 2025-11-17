@@ -1,0 +1,191 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  border-radius: 5px;
+  text-decoration: none;
+  list-style: none;
+  font-family: Arial, Helvetica, sans-serif;
+
+}
+body{
+  height: 100vh;
+  width: 100%;
+  
+}
+.text-strip {
+  width: 80%;
+  padding: 30px 40px;
+  background: rgba(255, 255, 255, 0.25); /* semi-transparent white */
+  backdrop-filter: blur(8px);            /* glass effect */
+  border-radius: 15px;
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.text-strip h1 {
+  font-size: 3.2rem;
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+  text-shadow: 0 3px 10px rgba(0,0,0,0.4);
+}
+
+.text-strip h2 {
+  font-size: 1.7rem;
+  font-weight: 500;
+  color: #f1f1f1;
+  letter-spacing: 1px;
+  text-shadow: 0 3px 10px rgba(0,0,0,0.4);
+}
+
+.moving-bg {
+  width: 100%;
+  height: 100vh;
+  background-image: url("./images/image1.0.jpg");
+  background-size: cover;
+  background-repeat: repeat-x;
+  animation: slideZoom 20s linear infinite;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@keyframes slideZoom {
+  0% {
+    background-position: 0 0;
+    background-size: 100%;
+  }
+  50% {
+    background-position: -50% 0;
+    background-size: 110%; /* Zoom mid-way */
+  }
+  100% {
+    background-position: -100% 0;
+    background-size: 120%; /* Final zoom */
+  }
+}
+/* Whole section */
+.four-box-section {
+  width: 100%;
+  text-align: center;
+  margin: 60px 0;
+}
+
+/* Box alignment */
+.box-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+/* Each image box */
+.box {
+  width: 250px;
+  height: 250px;
+  overflow: hidden;
+  border-radius: 10px;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+/* Hover effect */
+.box:hover {
+  transform: scale(1.05);
+  box-shadow: 0 15px 25px rgba(0,0,0,0.25);
+}
+
+.box:hover img {
+  transform: scale(1.1);
+}
+
+/* The text below (same style as your screenshot) */
+.sub-text {
+  margin-top: 30px;
+  font-size: 1.3rem;
+  font-style: italic;
+  line-height: 1.6;
+  width: 70%;
+  margin-left: auto;
+  margin-right: auto;
+  color: #333;
+}
+
+/* Section Background */
+.explore-india-pro {
+  padding: 70px 0;
+  background: #ccd2cf;
+  text-align: center;
+}
+
+/* Heading Style */
+.explore-heading {
+  font-size: 2.6rem;
+  font-weight: 800;
+  margin-bottom: 45px;
+  color: #333;
+  letter-spacing: 1.5px;
+}
+
+/* Grid Layout */
+.explore-pro-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 30px;
+  width: 85%;
+  margin: auto;
+}
+
+/* Card / Button Style */
+.explore-card {
+  position: relative;
+  height: 180px;
+  border-radius: 20px;
+  overflow: hidden;
+  cursor: pointer;
+  text-decoration: none;
+
+  background-image: var(--img);
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+/* Black gradient overlay for readability */
+.explore-card .overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.55), rgba(0,0,0,0.05));
+}
+
+/* Card Title Text */
+.explore-card .title {
+  position: relative;
+  color: white;
+  font-size: 1.5rem;
+  font-weight: 700;
+  padding-bottom: 15px;
+  text-shadow: 0 3px 8px rgba(0,0,0,0.5);
+}
+
+/* Hover Effects */
+.explore-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+}
+
+
